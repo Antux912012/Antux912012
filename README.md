@@ -2,7 +2,7 @@
 
 **Biological Scientist (B.Sc. Hons) · Bioinformatician · Scientific Systems Engineer**
 
-[Portfolio & CV](https://antux912012.github.io/) · [Imladris Workbench](https://antux912012.github.io/imladris/) · [Imladris on Web](https://github.com/Antux912012/imladris-on-web)
+[Portfolio & CV](https://antux912012.github.io/) · [Imladris Workbench](https://antux912012.github.io/imladris/) · [Imladris on Web](https://github.com/Antux912012/imladris-on-web) · [Belfalas Studio](https://github.com/Antux912012/Belfalas)
 
 ---
 
@@ -21,15 +21,20 @@ My focus is on building practical, reproducible computational infrastructure for
 
 ## Selected Projects
 
-### [Imladris](https://github.com/Antux912012/imladris) (`v0.42.1`) · [Landing Page](https://antux912012.github.io/imladris/) · [Wiki](https://github.com/Antux912012/imladris/wiki)
+### [Imladris](https://github.com/Antux912012/imladris) (`v0.46.1`) · [Landing Page](https://antux912012.github.io/imladris/) · [Releases](https://github.com/Antux912012/imladris/releases/tag/v0.46.1) · [Wiki](https://github.com/Antux912012/imladris/wiki)
 Native Linux scientific workbench and polyglot notebook studio (`Vala`, `GTK4`, `Libadwaita`, `GtkSourceView 5`, `WebKitGTK 6.0`, `Apache-2.0`).
-- **Domain Bridges**: **Elbereth** (ICH E9 statistical power & CDISC tables), **Arekyer** (Galaxy Project `usegalaxy.eu`/`.org` provenance loader with `libsecret-1`), **Taniquetil** (AlphaFold DB / PDB pLDDT inspection), and **Yavanna** (UniProtKB, Ensembl GRCh38, and RT-qPCR oligo calculator).
-- **Reproducibility & Governance**: 1:1 `.Rproj` and lossless `.ipynb` (`nbformat 4.5`) parity, `.mallorn` project bundles, `<doc>.provenance.lock.json` SHA-256 manifests, Air-Gapped Mode, PHI/PII Data Lock, and MCP D-Bus audit controls.
+- **Domain Bridges & Elrond AI**: **Elrond AI** local/BYOK scientific assistant, **Elbereth** (ICH E9 statistical power & CDISC tables), **Arekyer** (Galaxy Project `usegalaxy.eu`/`.org` provenance loader with `libsecret-1`), **Taniquetil** (AlphaFold DB / PDB pLDDT inspection), and **Yavanna** (UniProtKB, Ensembl GRCh38, and RT-qPCR oligo calculator).
+- **Reproducibility & Governance**: 1:1 `.Rproj` and lossless `.ipynb` (`nbformat 4.5`) parity, Nextflow/Snakemake workflows, Zotero/DOI citation tooling, `.mallorn` project bundles, `<doc>.provenance.lock.json` SHA-256 manifests, Air-Gapped Mode, PHI/PII Data Lock, and MCP D-Bus audit controls (`rpm`, `deb`, `flatpak`).
 
 ### [Imladris on Web](https://github.com/Antux912012/imladris-on-web) (`v0.1.0`)
 Self-hosted collaborative sister project to native Imladris (`TypeScript`, `React 19`, `CodeMirror 6`, `Fastify 5`, `Yjs CRDT`, `FastAPI`, `Apache-2.0`).
 - **Lab & University Collaboration**: Real-time multi-user editing, line-anchored inline comment threads, git-like revision checkpoints with line diffs and restore, and scoped RBAC invite tokens (`OWNER`, `EDITOR`, `REVIEWER`, `VIEWER`).
 - **Self-Hosting**: Deployable via Docker Compose, rootless Podman Compose, or Kubernetes (`deploy/k8s/`) with `SHARED` vs `PERSONAL` execution kernels and `AIR_GAPPED_MODE`.
+
+### [Belfalas](https://github.com/Antux912012/Belfalas) (`v1.0.1`) · [Releases](https://github.com/Antux912012/Belfalas/releases/tag/v1.0.1)
+Native Linux presentation studio crafted for 2026 GTK4 and Pantheon DE HIG (`Vala`, `GTK4`, `Libadwaita`, `GtkSourceView 5`, `WebKitGTK 6.0`, `Poppler`, `GPL-3.0-or-later`).
+- **Three Integrated Engines**: **Canvas** (direct-manipulation slide editor), **Web** (Reveal.js & Markdown live studio), and **Beamer** (LaTeX slide compiler with Poppler PDF preview).
+- **Elrond AI & Packaging**: Built-in **Elrond AI** integration, 4-mode adaptive theming (including Sepia & 7 accent swatches), and native `.flatpak` and `.deb` release packages.
 
 ### [Kepler OS](https://github.com/Antux912012/kepler-os)
 Immutable `x86-64-v3` Linux distribution tailored for computational biology and scientific computing, using atomic OSTree updates and Secure Boot.
