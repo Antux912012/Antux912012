@@ -31,7 +31,7 @@ Self-hosted collaborative sister project to native Imladris (`TypeScript`, `Reac
 - **Lab & University Collaboration**: Real-time multi-user editing, line-anchored inline comment threads, git-like revision checkpoints with line diffs and restore, and scoped RBAC invite tokens (`OWNER`, `EDITOR`, `REVIEWER`, `VIEWER`).
 - **Self-Hosting**: Deployable via Docker Compose, rootless Podman Compose, or Kubernetes (`deploy/k8s/`) with `SHARED` vs `PERSONAL` execution kernels and `AIR_GAPPED_MODE`.
 
-### [Belfalas](https://github.com/Antux912012/Belfalas) (`v1.0.1`) · [Releases](https://github.com/Antux912012/Belfalas/releases/tag/v1.0.1)
+### [Belfalas](https://github.com/Antux912012/Belfalas) (`v1.0.2`) · [Releases](https://github.com/Antux912012/Belfalas/releases/tag/v1.0.2)
 Native Linux presentation studio crafted for 2026 GTK4 and Pantheon DE HIG (`Vala`, `GTK4`, `Libadwaita`, `GtkSourceView 5`, `WebKitGTK 6.0`, `Poppler`, `GPL-3.0-or-later`).
 - **Three Integrated Engines**: **Canvas** (direct-manipulation slide editor), **Web** (Reveal.js & Markdown live studio), and **Beamer** (LaTeX slide compiler with Poppler PDF preview).
 - **Elrond AI & Packaging**: Built-in **Elrond AI** integration, 4-mode adaptive theming (including Sepia & 7 accent swatches), and native `.flatpak` and `.deb` release packages.
