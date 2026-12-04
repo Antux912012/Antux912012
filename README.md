@@ -21,7 +21,7 @@ My focus is on building practical, reproducible computational infrastructure for
 
 ## Selected Projects
 
-### [Imladris](https://github.com/Antux912012/imladris) (`v0.46.1`) · [Landing Page](https://antux912012.github.io/imladris/) · [Releases](https://github.com/Antux912012/imladris/releases/tag/v0.46.1) · [Wiki](https://github.com/Antux912012/imladris/wiki)
+### [Imladris](https://github.com/Antux912012/imladris) (`v0.46.2`) · [Landing Page](https://antux912012.github.io/imladris/) · [Releases](https://github.com/Antux912012/imladris/releases/tag/v0.46.2) · [Wiki](https://github.com/Antux912012/imladris/wiki)
 Native Linux scientific workbench and polyglot notebook studio (`Vala`, `GTK4`, `Libadwaita`, `GtkSourceView 5`, `WebKitGTK 6.0`, `Apache-2.0`).
 - **Domain Bridges & Elrond AI**: **Elrond AI** local/BYOK scientific assistant, **Elbereth** (ICH E9 statistical power & CDISC tables), **Arekyer** (Galaxy Project `usegalaxy.eu`/`.org` provenance loader with `libsecret-1`), **Taniquetil** (AlphaFold DB / PDB pLDDT inspection), and **Yavanna** (UniProtKB, Ensembl GRCh38, and RT-qPCR oligo calculator).
 - **Reproducibility & Governance**: 1:1 `.Rproj` and lossless `.ipynb` (`nbformat 4.5`) parity, Nextflow/Snakemake workflows, Zotero/DOI citation tooling, `.mallorn` project bundles, `<doc>.provenance.lock.json` SHA-256 manifests, Air-Gapped Mode, PHI/PII Data Lock, and MCP D-Bus audit controls (`rpm`, `deb`, `flatpak`).
